@@ -11,7 +11,6 @@ fs.readFile('index.html', (err, data) => {
 
 const server = http.createServer((req, res) => {
     console.log("Hello World");
-
     const order = {
         orderId: 10987,
         des: "delhi",
