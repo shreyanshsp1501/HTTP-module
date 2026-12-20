@@ -19,7 +19,6 @@ const http = require("http");
 //        }
    // });
    
-
    import http from 'http'
    import fs from 'fs'
     const data = fs.readFileSync("config.JSON")
