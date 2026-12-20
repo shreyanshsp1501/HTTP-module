@@ -1,6 +1,5 @@
 const http = require('http');
 const fs = require('fs');
-
 fs.readFile('index.html', (err, data) => {
 
     if (err) {
