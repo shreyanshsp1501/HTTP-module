@@ -4,7 +4,6 @@ const homePage = fs.readFileSync("home.html")
 const server = http.createServer((req, res) => {
     console.log("HELLO WORLD");
     console.log("URL:", req.url);
-
     if (req.url === "/") {
         res.end("hello from home page");
     }
