@@ -2,7 +2,6 @@ const http = require('http');
 import fs from'fs'
 const homePage = fs.readFileSync("home.html")
 const server = http.createServer((req, res) => {
-
     console.log("HELLO WORLD");
     console.log("URL:", req.url);
 
