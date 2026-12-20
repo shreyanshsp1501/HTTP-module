@@ -20,11 +20,8 @@ const server = http.createServer((req, res) => {
         "Content-Type": "application/json",
         "custom-header": "Hello ECE"
     });
-
     res.end(JSON.stringify(order));
-
 });
-
 server.listen(3000, "127.0.0.1", () => {
     console.log("Server is running...");
 });
