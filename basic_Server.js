@@ -8,7 +8,6 @@ fs.readFile('index.html', (err, data) => {
         console.log(data);
     }
 });
-
 const server = http.createServer((req, res) => {
     console.log("Hello World");
     const order = {
