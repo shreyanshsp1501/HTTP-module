@@ -20,7 +20,6 @@ const server = http.createServer((req, res) => {
         res.end("Page Not Found");
     }
 });
-
 server.listen(3000, "127.0.0.1", () => {
     console.log("SERVER IS RUNNING");
 });
