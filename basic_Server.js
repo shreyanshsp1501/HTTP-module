@@ -16,7 +16,6 @@ const server = http.createServer((req, res) => {
         sourse: "Ghaziabad",
         username: "Shreyansh"
     };
-
     res.writeHead(200, {
         "Content-Type": "application/json",
         "custom-header": "Hello ECE"
