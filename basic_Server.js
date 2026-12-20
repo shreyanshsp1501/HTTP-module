@@ -7,7 +7,6 @@ fs.readFile('index.html', (err, data) => {
     else {
         console.log(data);
     }
-
 });
 
 const server = http.createServer((req, res) => {
